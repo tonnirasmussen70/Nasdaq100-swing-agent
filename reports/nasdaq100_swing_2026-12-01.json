@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-12-01T10:02:56.599838+00:00",
+  "qualified": [],
+  "near_miss": [
+    {
+      "ticker": "TSLA",
+      "close": 413.46,
+      "pattern": "None",
+      "setup_type": "None",
+      "entry": 415.83,
+      "stop": 384.0,
+      "target": 479.49,
+      "reward_risk": 2.0,
+      "beta": 1.42,
+      "return_1w_pct": 19.64,
+      "return_1m_pct": 2.59,
+      "return_3m_pct": 12.44,
+      "relative_strength_3m_pct": 20.56,
+      "volume_ratio": 1.3,
+      "score": 58.1,
+      "position_size_shares": 1,
+      "risk_dkk": 217.88,
+      "position_value_dkk": 2846.27,
+      "failed_filters": [
+        "no_confirmed_1h_pattern"
+      ]
+    },
+    {
+      "ticker": "HON",
+      "close": 228.18,
+      "pattern": "Morning star",
+      "setup_type": "Reversal",
+      "entry": 229.16,
+      "stop": 223.9,
+      "target": 239.67,
+      "reward_risk": 2.0,
+      "beta": 0.42,
+      "return_1w_pct": 7.31,
+      "return_1m_pct": 3.04,
+      "return_3m_pct": 7.2,
+      "relative_strength_3m_pct": 15.32,
+      "volume_ratio": 1.95,
+      "score": 55.8,
+      "position_size_shares": 2,
+      "risk_dkk": 71.94,
+      "position_value_dkk": 3137.04,
+      "failed_filters": [
+        "beta_below_threshold"
+      ]
+    }
+  ],
+  "changes": {
+    "new": [],
+    "removed": []
+  },
+  "data_failures": [
+    "EA",
+    "EXC"
+  ]
+}
