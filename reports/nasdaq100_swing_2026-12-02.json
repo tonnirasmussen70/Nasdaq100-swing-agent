@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-12-02T16:55:49.162809+00:00",
+  "qualified": [],
+  "near_miss": [
+    {
+      "ticker": "MPWR",
+      "close": 1381.45,
+      "pattern": "Morning star",
+      "setup_type": "Reversal",
+      "entry": 1390.26,
+      "stop": 1329.47,
+      "target": 1511.83,
+      "reward_risk": 2.0,
+      "beta": 2.02,
+      "return_1w_pct": 6.89,
+      "return_1m_pct": 17.67,
+      "return_3m_pct": 16.47,
+      "relative_strength_3m_pct": 21.81,
+      "volume_ratio": 0.73,
+      "score": 61.5,
+      "position_size_shares": 0,
+      "risk_dkk": 0.0,
+      "position_value_dkk": 0.0,
+      "failed_filters": [
+        "volume_not_above_20d"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "close": 266.2,
+      "pattern": "None",
+      "setup_type": "None",
+      "entry": 267.34,
+      "stop": 259.04,
+      "target": 283.93,
+      "reward_risk": 2.0,
+      "beta": 1.27,
+      "return_1w_pct": 5.56,
+      "return_1m_pct": 4.11,
+      "return_3m_pct": 22.07,
+      "relative_strength_3m_pct": 27.41,
+      "volume_ratio": 1.02,
+      "score": 58.9,
+      "position_size_shares": 2,
+      "risk_dkk": 114.43,
+      "position_value_dkk": 3687.27,
+      "failed_filters": [
+        "no_confirmed_1h_pattern"
+      ]
+    }
+  ],
+  "changes": {
+    "new": [],
+    "removed": []
+  },
+  "data_failures": [
+    "EA"
+  ]
+}
