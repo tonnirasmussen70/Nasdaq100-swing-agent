@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:33:40.648145+00:00",
+  "generated_at": "2026-12-04T11:03:40.347792+00:00",
   "mode": "paper_observation",
   "pullback": [
     {
@@ -9,7 +9,7 @@
       "atr14": 17.77,
       "return_3m_pct": 16.6,
       "rs_vs_ndx_3m_pct": 23.0,
-      "volume_ratio": 0.61,
+      "volume_ratio": 0.62,
       "entry": 294.63,
       "stop": 263.53,
       "target_2r": 356.83
@@ -23,8 +23,8 @@
       "rs_vs_ndx_3m_pct": 15.8,
       "volume_ratio": 0.64,
       "entry": 53.61,
-      "stop": 51.41,
-      "target_2r": 58.01
+      "stop": 51.4,
+      "target_2r": 58.03
     }
   ],
   "breakout": [
@@ -35,7 +35,7 @@
       "atr14": 26.51,
       "return_3m_pct": 39.2,
       "rs_vs_ndx_3m_pct": 45.5,
-      "volume_ratio": 2.14,
+      "volume_ratio": 2.2,
       "entry": 461.91,
       "stop": 415.52,
       "target_2r": 554.69
