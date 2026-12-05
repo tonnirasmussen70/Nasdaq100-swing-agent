@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-12-05T02:58:38.782824+00:00",
+  "qualified": [],
+  "near_miss": [
+    {
+      "ticker": "NXPI",
+      "close": 268.46,
+      "pattern": "None",
+      "setup_type": "None",
+      "entry": 273.87,
+      "stop": 267.5,
+      "target": 286.61,
+      "reward_risk": 2.0,
+      "beta": 1.29,
+      "return_1w_pct": 6.09,
+      "return_1m_pct": 1.35,
+      "return_3m_pct": 18.42,
+      "relative_strength_3m_pct": 27.39,
+      "volume_ratio": 1.07,
+      "score": 51.0,
+      "position_size_shares": 2,
+      "risk_dkk": 87.9,
+      "position_value_dkk": 3780.38,
+      "failed_filters": [
+        "no_confirmed_1h_pattern"
+      ]
+    }
+  ],
+  "changes": {
+    "new": [],
+    "removed": []
+  },
+  "data_failures": [
+    "EA"
+  ]
+}
