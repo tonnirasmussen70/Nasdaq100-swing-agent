@@ -1,7 +1,7 @@
 {
   "mode": "pre_cost_execution_feasibility",
   "source_signal": "NQ=F",
-  "usd_dkk": 6.8976,
+  "usd_dkk": 6.8733,
   "risk_budget_dkk": 200.0,
   "risk_budget_pct": 1.0,
   "contracts": {
@@ -56,5 +56,5 @@
   },
   "latest_signals": {},
   "warning": "This is a distance-based pre-cost feasibility model. It uses NQ=F signal point distances and does not assume broker availability, margin approval, commissions, slippage, or identical executable prices in MNQ/NNQ. Use an actual target-contract feed and broker cost schedule before live trading.",
-  "generated_at": "2026-12-04T15:49:15.574352+00:00"
+  "generated_at": "2026-12-07T20:39:43.138188+00:00"
 }
