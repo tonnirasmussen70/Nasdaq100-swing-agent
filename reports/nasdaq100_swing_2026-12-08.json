@@ -1,0 +1,83 @@
+{
+  "generated_at": "2026-12-08T07:11:31.250261+00:00",
+  "qualified": [],
+  "near_miss": [
+    {
+      "ticker": "PANW",
+      "close": 455.36,
+      "pattern": "Bullish engulfing",
+      "setup_type": "Reversal",
+      "entry": 457.15,
+      "stop": 444.63,
+      "target": 482.19,
+      "reward_risk": 2.0,
+      "beta": 0.89,
+      "return_1w_pct": 12.67,
+      "return_1m_pct": 44.64,
+      "return_3m_pct": 35.06,
+      "relative_strength_3m_pct": 45.41,
+      "volume_ratio": 1.06,
+      "score": 66.9,
+      "position_size_shares": 1,
+      "risk_dkk": 86.04,
+      "position_value_dkk": 3141.93,
+      "failed_filters": [
+        "beta_below_threshold"
+      ]
+    },
+    {
+      "ticker": "MAR",
+      "close": 425.77,
+      "pattern": "Morning star",
+      "setup_type": "Reversal",
+      "entry": 426.05,
+      "stop": 421.86,
+      "target": 434.42,
+      "reward_risk": 2.0,
+      "beta": 0.21,
+      "return_1w_pct": 1.16,
+      "return_1m_pct": 2.22,
+      "return_3m_pct": 29.73,
+      "relative_strength_3m_pct": 40.08,
+      "volume_ratio": 1.08,
+      "score": 57.5,
+      "position_size_shares": 1,
+      "risk_dkk": 28.77,
+      "position_value_dkk": 2928.16,
+      "failed_filters": [
+        "beta_below_threshold"
+      ]
+    },
+    {
+      "ticker": "PLTR",
+      "close": 177.57,
+      "pattern": "Bullish engulfing",
+      "setup_type": "Reversal",
+      "entry": 177.85,
+      "stop": 174.13,
+      "target": 185.29,
+      "reward_risk": 2.0,
+      "beta": 1.23,
+      "return_1w_pct": 5.45,
+      "return_1m_pct": 14.56,
+      "return_3m_pct": 4.26,
+      "relative_strength_3m_pct": 14.61,
+      "volume_ratio": 0.68,
+      "score": 31.5,
+      "position_size_shares": 3,
+      "risk_dkk": 76.66,
+      "position_value_dkk": 3667.05,
+      "failed_filters": [
+        "volume_not_above_20d"
+      ]
+    }
+  ],
+  "changes": {
+    "new": [],
+    "removed": []
+  },
+  "data_failures": [
+    "EA",
+    "WBD"
+  ]
+}
