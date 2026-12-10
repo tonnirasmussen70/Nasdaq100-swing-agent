@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-12-10T09:51:12.294851+00:00",
+  "qualified": [],
+  "near_miss": [
+    {
+      "ticker": "APP",
+      "close": 437.25,
+      "pattern": "Morning star",
+      "setup_type": "Reversal",
+      "entry": 437.78,
+      "stop": 393.2,
+      "target": 526.93,
+      "reward_risk": 2.0,
+      "beta": 0.92,
+      "return_1w_pct": 3.46,
+      "return_1m_pct": 6.59,
+      "return_3m_pct": 38.96,
+      "relative_strength_3m_pct": 46.69,
+      "volume_ratio": 1.02,
+      "score": 65.3,
+      "position_size_shares": 0,
+      "risk_dkk": 0.0,
+      "position_value_dkk": 0.0,
+      "failed_filters": [
+        "beta_below_threshold"
+      ]
+    },
+    {
+      "ticker": "SHOP",
+      "close": 154.08,
+      "pattern": "Morning star",
+      "setup_type": "Reversal",
+      "entry": 154.66,
+      "stop": 148.91,
+      "target": 166.15,
+      "reward_risk": 2.0,
+      "beta": 0.93,
+      "return_1w_pct": 8.08,
+      "return_1m_pct": 1.33,
+      "return_3m_pct": 21.71,
+      "relative_strength_3m_pct": 29.44,
+      "volume_ratio": 1.22,
+      "score": 63.3,
+      "position_size_shares": 3,
+      "risk_dkk": 118.55,
+      "position_value_dkk": 3191.0,
+      "failed_filters": [
+        "beta_below_threshold"
+      ]
+    },
+    {
+      "ticker": "CSCO",
+      "close": 120.58,
+      "pattern": "Bullish engulfing",
+      "setup_type": "Reversal",
+      "entry": 121.08,
+      "stop": 116.36,
+      "target": 130.52,
+      "reward_risk": 2.0,
+      "beta": 0.88,
+      "return_1w_pct": 18.86,
+      "return_1m_pct": 22.22,
+      "return_3m_pct": 12.66,
+      "relative_strength_3m_pct": 20.39,
+      "volume_ratio": 1.2,
+      "score": 57.5,
+      "position_size_shares": 4,
+      "risk_dkk": 129.79,
+      "position_value_dkk": 3330.9,
+      "failed_filters": [
+        "beta_below_threshold"
+      ]
+    },
+    {
+      "ticker": "CCEP",
+      "close": 121.82,
+      "pattern": "Morning star",
+      "setup_type": "Reversal",
+      "entry": 122.04,
+      "stop": 120.65,
+      "target": 124.81,
+      "reward_risk": 2.0,
+      "beta": -0.12,
+      "return_1w_pct": 2.8,
+      "return_1m_pct": 5.08,
+      "return_3m_pct": 20.0,
+      "relative_strength_3m_pct": 27.74,
+      "volume_ratio": 1.06,
+      "score": 52.1,
+      "position_size_shares": 4,
+      "risk_dkk": 38.18,
+      "position_value_dkk": 3357.22,
+      "failed_filters": [
+        "beta_below_threshold"
+      ]
+    }
+  ],
+  "changes": {
+    "new": [],
+    "removed": []
+  },
+  "data_failures": [
+    "EA"
+  ]
+}
