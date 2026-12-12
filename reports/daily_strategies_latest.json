@@ -1,21 +1,106 @@
 {
-  "generated_at": "2026-12-11T11:34:49.187734+00:00",
+  "generated_at": "2026-12-12T11:52:17.391167+00:00",
   "mode": "paper_observation",
   "pullback": [
     {
-      "ticker": "KHC",
-      "close": 25.0,
-      "rsi14": 51.9,
-      "atr14": 0.82,
-      "return_3m_pct": 3.2,
-      "rs_vs_ndx_3m_pct": 14.8,
-      "volume_ratio": 1.4,
-      "entry": 25.0,
-      "stop": 23.57,
-      "target_2r": 27.85
+      "ticker": "AMGN",
+      "close": 472.32,
+      "rsi14": 54.9,
+      "atr14": 12.53,
+      "return_3m_pct": 24.5,
+      "rs_vs_ndx_3m_pct": 34.2,
+      "volume_ratio": 0.73,
+      "entry": 472.32,
+      "stop": 450.39,
+      "target_2r": 516.17
+    },
+    {
+      "ticker": "GEHC",
+      "close": 78.41,
+      "rsi14": 42.8,
+      "atr14": 1.96,
+      "return_3m_pct": 22.1,
+      "rs_vs_ndx_3m_pct": 31.8,
+      "volume_ratio": 0.9,
+      "entry": 78.41,
+      "stop": 74.98,
+      "target_2r": 85.27
+    },
+    {
+      "ticker": "NXPI",
+      "close": 252.0,
+      "rsi14": 48.7,
+      "atr14": 14.93,
+      "return_3m_pct": 13.3,
+      "rs_vs_ndx_3m_pct": 23.0,
+      "volume_ratio": 2.33,
+      "entry": 252.0,
+      "stop": 225.87,
+      "target_2r": 304.26
+    },
+    {
+      "ticker": "CTAS",
+      "close": 223.09,
+      "rsi14": 52.2,
+      "atr14": 4.77,
+      "return_3m_pct": 11.3,
+      "rs_vs_ndx_3m_pct": 21.0,
+      "volume_ratio": 0.87,
+      "entry": 223.09,
+      "stop": 214.74,
+      "target_2r": 239.8
+    },
+    {
+      "ticker": "FAST",
+      "close": 52.41,
+      "rsi14": 47.2,
+      "atr14": 1.22,
+      "return_3m_pct": 6.5,
+      "rs_vs_ndx_3m_pct": 16.2,
+      "volume_ratio": 1.37,
+      "entry": 52.41,
+      "stop": 50.28,
+      "target_2r": 56.68
+    },
+    {
+      "ticker": "PYPL",
+      "close": 55.49,
+      "rsi14": 43.1,
+      "atr14": 1.8,
+      "return_3m_pct": 3.0,
+      "rs_vs_ndx_3m_pct": 12.6,
+      "volume_ratio": 0.84,
+      "entry": 55.49,
+      "stop": 52.34,
+      "target_2r": 61.79
+    },
+    {
+      "ticker": "AMZN",
+      "close": 252.39,
+      "rsi14": 46.7,
+      "atr14": 8.52,
+      "return_3m_pct": -0.5,
+      "rs_vs_ndx_3m_pct": 9.2,
+      "volume_ratio": 0.84,
+      "entry": 252.39,
+      "stop": 237.47,
+      "target_2r": 282.23
     }
   ],
-  "breakout": [],
+  "breakout": [
+    {
+      "ticker": "SHOP",
+      "close": 161.28,
+      "rsi14": 61.0,
+      "atr14": 9.07,
+      "return_3m_pct": 20.5,
+      "rs_vs_ndx_3m_pct": 30.1,
+      "volume_ratio": 7.43,
+      "entry": 161.28,
+      "stop": 149.54,
+      "target_2r": 184.75
+    }
+  ],
   "data_failures": [
     "EA",
     "HONA",
