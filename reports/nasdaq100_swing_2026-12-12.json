@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-12-12T11:18:07.917485+00:00",
+  "qualified": [],
+  "near_miss": [
+    {
+      "ticker": "APP",
+      "close": 448.33,
+      "pattern": "Bullish engulfing",
+      "setup_type": "Reversal",
+      "entry": 450.17,
+      "stop": 433.82,
+      "target": 482.86,
+      "reward_risk": 2.0,
+      "beta": 0.9,
+      "return_1w_pct": 15.75,
+      "return_1m_pct": 10.81,
+      "return_3m_pct": 34.19,
+      "relative_strength_3m_pct": 43.86,
+      "volume_ratio": 1.01,
+      "score": 63.5,
+      "position_size_shares": 1,
+      "risk_dkk": 113.29,
+      "position_value_dkk": 3120.34,
+      "failed_filters": [
+        "beta_below_threshold"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "close": 350.87,
+      "pattern": "Bullish engulfing",
+      "setup_type": "Reversal",
+      "entry": 352.98,
+      "stop": 321.38,
+      "target": 416.19,
+      "reward_risk": 2.0,
+      "beta": 1.51,
+      "return_1w_pct": 10.6,
+      "return_1m_pct": 1.62,
+      "return_3m_pct": 1.95,
+      "relative_strength_3m_pct": 11.61,
+      "volume_ratio": 1.89,
+      "score": 53.8,
+      "position_size_shares": 1,
+      "risk_dkk": 219.04,
+      "position_value_dkk": 2446.71,
+      "failed_filters": [
+        "ema50_below_ema200"
+      ]
+    },
+    {
+      "ticker": "META",
+      "close": 687.5,
+      "pattern": "Bullish engulfing",
+      "setup_type": "Reversal",
+      "entry": 688.42,
+      "stop": 641.97,
+      "target": 781.31,
+      "reward_risk": 2.0,
+      "beta": 0.78,
+      "return_1w_pct": 9.85,
+      "return_1m_pct": 9.32,
+      "return_3m_pct": 3.35,
+      "relative_strength_3m_pct": 13.01,
+      "volume_ratio": 1.52,
+      "score": 43.9,
+      "position_size_shares": 0,
+      "risk_dkk": 0.0,
+      "position_value_dkk": 0.0,
+      "failed_filters": [
+        "beta_below_threshold"
+      ]
+    }
+  ],
+  "changes": {
+    "new": [],
+    "removed": []
+  },
+  "data_failures": [
+    "EA"
+  ]
+}
