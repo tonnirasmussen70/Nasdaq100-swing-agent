@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-12-16T09:33:22.939259+00:00",
+  "qualified": [],
+  "near_miss": [],
+  "changes": {
+    "new": [],
+    "removed": []
+  },
+  "data_failures": [
+    "EA",
+    "WDC"
+  ]
+}
