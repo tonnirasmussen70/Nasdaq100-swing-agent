@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-12-17T01:51:41.064367+00:00",
+  "qualified": [],
+  "near_miss": [
+    {
+      "ticker": "SHOP",
+      "close": 168.26,
+      "pattern": "Inside bar breakout",
+      "setup_type": "Continuation",
+      "entry": 169.37,
+      "stop": 163.81,
+      "target": 180.48,
+      "reward_risk": 2.0,
+      "beta": 0.95,
+      "return_1w_pct": 11.71,
+      "return_1m_pct": 14.57,
+      "return_3m_pct": 29.67,
+      "relative_strength_3m_pct": 40.52,
+      "volume_ratio": 1.23,
+      "score": 68.2,
+      "position_size_shares": 3,
+      "risk_dkk": 116.67,
+      "position_value_dkk": 3557.38,
+      "failed_filters": [
+        "beta_below_threshold"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "close": 359.73,
+      "pattern": "None",
+      "setup_type": "None",
+      "entry": 368.85,
+      "stop": 349.05,
+      "target": 408.44,
+      "reward_risk": 2.0,
+      "beta": 1.48,
+      "return_1w_pct": 12.15,
+      "return_1m_pct": 0.85,
+      "return_3m_pct": 3.26,
+      "relative_strength_3m_pct": 14.11,
+      "volume_ratio": 1.01,
+      "score": 37.6,
+      "position_size_shares": 1,
+      "risk_dkk": 138.58,
+      "position_value_dkk": 2582.4,
+      "failed_filters": [
+        "no_confirmed_1h_pattern"
+      ]
+    }
+  ],
+  "changes": {
+    "new": [],
+    "removed": []
+  },
+  "data_failures": [
+    "EA"
+  ]
+}
