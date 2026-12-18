@@ -1,7 +1,9 @@
 {
-  "qualified": [],
-  "near_miss": [
+  "qualified": [
     "AVGO",
-    "SHOP"
+    "MPWR"
+  ],
+  "near_miss": [
+    "NXPI"
   ]
 }

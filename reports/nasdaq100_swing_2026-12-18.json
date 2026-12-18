@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-12-18T00:52:25.197580+00:00",
+  "qualified": [
+    {
+      "ticker": "MPWR",
+      "close": 1540.77,
+      "pattern": "Bull flag breakout",
+      "setup_type": "Continuation",
+      "entry": 1545.77,
+      "stop": 1355.67,
+      "target": 1925.97,
+      "reward_risk": 2.0,
+      "beta": 2.08,
+      "return_1w_pct": 19.43,
+      "return_1m_pct": 16.9,
+      "return_3m_pct": 26.64,
+      "relative_strength_3m_pct": 34.19,
+      "volume_ratio": 1.46,
+      "score": 88.0,
+      "position_size_shares": 0,
+      "risk_dkk": 0.0,
+      "position_value_dkk": 0.0,
+      "failed_filters": []
+    },
+    {
+      "ticker": "AVGO",
+      "close": 389.05,
+      "pattern": "Bull flag breakout",
+      "setup_type": "Continuation",
+      "entry": 389.96,
+      "stop": 355.78,
+      "target": 458.32,
+      "reward_risk": 2.0,
+      "beta": 1.48,
+      "return_1w_pct": 20.58,
+      "return_1m_pct": 13.89,
+      "return_3m_pct": 8.99,
+      "relative_strength_3m_pct": 16.54,
+      "volume_ratio": 1.23,
+      "score": 58.2,
+      "position_size_shares": 1,
+      "risk_dkk": 238.12,
+      "position_value_dkk": 2716.91,
+      "failed_filters": []
+    }
+  ],
+  "near_miss": [
+    {
+      "ticker": "NXPI",
+      "close": 273.03,
+      "pattern": "Bull flag breakout",
+      "setup_type": "Continuation",
+      "entry": 273.83,
+      "stop": 250.16,
+      "target": 321.16,
+      "reward_risk": 2.0,
+      "beta": 1.32,
+      "return_1w_pct": 8.56,
+      "return_1m_pct": 8.45,
+      "return_3m_pct": 20.11,
+      "relative_strength_3m_pct": 27.66,
+      "volume_ratio": 0.99,
+      "score": 59.9,
+      "position_size_shares": 1,
+      "risk_dkk": 164.88,
+      "position_value_dkk": 1907.79,
+      "failed_filters": [
+        "volume_not_above_20d"
+      ]
+    }
+  ],
+  "changes": {
+    "new": [
+      "AVGO",
+      "MPWR"
+    ],
+    "removed": []
+  },
+  "data_failures": [
+    "EA"
+  ]
+}
