@@ -1,0 +1,175 @@
+{
+  "generated_at": "2026-12-19T00:46:25.647075+00:00",
+  "qualified": [
+    {
+      "ticker": "PLTR",
+      "close": 204.29,
+      "pattern": "Bullish engulfing",
+      "setup_type": "Reversal",
+      "entry": 204.62,
+      "stop": 192.68,
+      "target": 228.51,
+      "reward_risk": 2.0,
+      "beta": 1.23,
+      "return_1w_pct": 13.59,
+      "return_1m_pct": 30.38,
+      "return_3m_pct": 11.56,
+      "relative_strength_3m_pct": 20.27,
+      "volume_ratio": 2.08,
+      "score": 71.8,
+      "position_size_shares": 2,
+      "risk_dkk": 167.4,
+      "position_value_dkk": 2867.89,
+      "failed_filters": []
+    },
+    {
+      "ticker": "AVGO",
+      "close": 391.36,
+      "pattern": "Inside bar breakout",
+      "setup_type": "Continuation",
+      "entry": 395.28,
+      "stop": 381.4,
+      "target": 423.06,
+      "reward_risk": 2.0,
+      "beta": 1.47,
+      "return_1w_pct": 11.47,
+      "return_1m_pct": 10.45,
+      "return_3m_pct": 7.83,
+      "relative_strength_3m_pct": 16.54,
+      "volume_ratio": 2.89,
+      "score": 69.2,
+      "position_size_shares": 1,
+      "risk_dkk": 97.32,
+      "position_value_dkk": 2770.06,
+      "failed_filters": []
+    }
+  ],
+  "near_miss": [
+    {
+      "ticker": "MPWR",
+      "close": 1538.0,
+      "pattern": "None",
+      "setup_type": "None",
+      "entry": 1544.85,
+      "stop": 1476.61,
+      "target": 1681.33,
+      "reward_risk": 2.0,
+      "beta": 2.07,
+      "return_1w_pct": 12.96,
+      "return_1m_pct": 17.3,
+      "return_3m_pct": 20.53,
+      "relative_strength_3m_pct": 29.24,
+      "volume_ratio": 1.75,
+      "score": 86.3,
+      "position_size_shares": 0,
+      "risk_dkk": 0.0,
+      "position_value_dkk": 0.0,
+      "failed_filters": [
+        "no_confirmed_1h_pattern"
+      ]
+    },
+    {
+      "ticker": "CSCO",
+      "close": 130.98,
+      "pattern": "Hammer",
+      "setup_type": "Reversal",
+      "entry": 131.25,
+      "stop": 124.35,
+      "target": 145.05,
+      "reward_risk": 2.0,
+      "beta": 0.89,
+      "return_1w_pct": 11.39,
+      "return_1m_pct": 34.77,
+      "return_3m_pct": 17.96,
+      "relative_strength_3m_pct": 26.67,
+      "volume_ratio": 2.96,
+      "score": 77.5,
+      "position_size_shares": 4,
+      "risk_dkk": 193.36,
+      "position_value_dkk": 3679.08,
+      "failed_filters": [
+        "beta_below_threshold"
+      ]
+    },
+    {
+      "ticker": "SNPS",
+      "close": 481.1,
+      "pattern": "Hammer",
+      "setup_type": "Reversal",
+      "entry": 481.85,
+      "stop": 468.95,
+      "target": 507.66,
+      "reward_risk": 2.0,
+      "beta": 1.11,
+      "return_1w_pct": 10.55,
+      "return_1m_pct": 10.8,
+      "return_3m_pct": 19.67,
+      "relative_strength_3m_pct": 28.38,
+      "volume_ratio": 1.87,
+      "score": 73.7,
+      "position_size_shares": 1,
+      "risk_dkk": 90.43,
+      "position_value_dkk": 3376.72,
+      "failed_filters": [
+        "beta_below_threshold"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "close": 273.67,
+      "pattern": "None",
+      "setup_type": "None",
+      "entry": 275.41,
+      "stop": 267.41,
+      "target": 291.39,
+      "reward_risk": 2.0,
+      "beta": 1.32,
+      "return_1w_pct": 8.57,
+      "return_1m_pct": 8.8,
+      "return_3m_pct": 18.19,
+      "relative_strength_3m_pct": 26.9,
+      "volume_ratio": 1.47,
+      "score": 64.9,
+      "position_size_shares": 2,
+      "risk_dkk": 112.03,
+      "position_value_dkk": 3859.98,
+      "failed_filters": [
+        "no_confirmed_1h_pattern"
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "close": 393.33,
+      "pattern": "Inside bar breakout",
+      "setup_type": "Continuation",
+      "entry": 394.07,
+      "stop": 372.17,
+      "target": 437.87,
+      "reward_risk": 2.0,
+      "beta": 1.37,
+      "return_1w_pct": 12.65,
+      "return_1m_pct": 2.5,
+      "return_3m_pct": 4.8,
+      "relative_strength_3m_pct": 13.52,
+      "volume_ratio": 1.58,
+      "score": 49.6,
+      "position_size_shares": 1,
+      "risk_dkk": 153.47,
+      "position_value_dkk": 2761.55,
+      "failed_filters": [
+        "ema50_below_ema200"
+      ]
+    }
+  ],
+  "changes": {
+    "new": [
+      "PLTR"
+    ],
+    "removed": [
+      "MPWR"
+    ]
+  },
+  "data_failures": [
+    "EA"
+  ]
+}
