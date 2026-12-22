@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-22T02:47:22.898851+00:00",
+  "qualified": [],
+  "near_miss": [
+    {
+      "ticker": "MPWR",
+      "close": 1532.98,
+      "pattern": "None",
+      "setup_type": "None",
+      "entry": 1536.43,
+      "stop": 1488.49,
+      "target": 1632.31,
+      "reward_risk": 2.0,
+      "beta": 2.07,
+      "return_1w_pct": 18.96,
+      "return_1m_pct": 18.26,
+      "return_3m_pct": 11.17,
+      "relative_strength_3m_pct": 20.39,
+      "volume_ratio": 1.05,
+      "score": 58.0,
+      "position_size_shares": 0,
+      "risk_dkk": 0.0,
+      "position_value_dkk": 0.0,
+      "failed_filters": [
+        "no_confirmed_1h_pattern"
+      ]
+    }
+  ],
+  "changes": {
+    "new": [],
+    "removed": [
+      "AVGO",
+      "PLTR"
+    ]
+  },
+  "data_failures": [
+    "EA"
+  ]
+}
