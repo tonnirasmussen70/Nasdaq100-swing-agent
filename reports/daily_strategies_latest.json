@@ -1,56 +1,7 @@
 {
-  "generated_at": "2026-12-22T03:20:29.221308+00:00",
+  "generated_at": "2026-12-23T02:20:56.458262+00:00",
   "mode": "paper_observation",
-  "pullback": [
-    {
-      "ticker": "ABNB",
-      "close": 185.18,
-      "rsi14": 54.6,
-      "atr14": 5.16,
-      "return_3m_pct": 14.4,
-      "rs_vs_ndx_3m_pct": 23.7,
-      "volume_ratio": 0.63,
-      "entry": 185.18,
-      "stop": 176.14,
-      "target_2r": 203.25
-    },
-    {
-      "ticker": "XEL",
-      "close": 78.22,
-      "rsi14": 46.6,
-      "atr14": 1.37,
-      "return_3m_pct": 8.5,
-      "rs_vs_ndx_3m_pct": 17.8,
-      "volume_ratio": 0.81,
-      "entry": 78.22,
-      "stop": 75.82,
-      "target_2r": 83.03
-    },
-    {
-      "ticker": "LIN",
-      "close": 500.5,
-      "rsi14": 44.4,
-      "atr14": 8.88,
-      "return_3m_pct": 8.0,
-      "rs_vs_ndx_3m_pct": 17.2,
-      "volume_ratio": 0.82,
-      "entry": 500.5,
-      "stop": 484.97,
-      "target_2r": 531.56
-    },
-    {
-      "ticker": "KHC",
-      "close": 23.54,
-      "rsi14": 41.0,
-      "atr14": 0.76,
-      "return_3m_pct": -0.4,
-      "rs_vs_ndx_3m_pct": 8.9,
-      "volume_ratio": 1.03,
-      "entry": 23.54,
-      "stop": 22.22,
-      "target_2r": 26.18
-    }
-  ],
+  "pullback": [],
   "breakout": [],
   "data_failures": [
     "EA",
