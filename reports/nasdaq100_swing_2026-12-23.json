@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-23T01:31:54.825445+00:00",
+  "qualified": [
+    {
+      "ticker": "PLTR",
+      "close": 205.75,
+      "pattern": "Bullish engulfing",
+      "setup_type": "Reversal",
+      "entry": 206.01,
+      "stop": 201.77,
+      "target": 214.49,
+      "reward_risk": 2.0,
+      "beta": 1.22,
+      "return_1w_pct": 17.71,
+      "return_1m_pct": 34.72,
+      "return_3m_pct": 11.92,
+      "relative_strength_3m_pct": 21.57,
+      "volume_ratio": 1.01,
+      "score": 47.2,
+      "position_size_shares": 2,
+      "risk_dkk": 59.28,
+      "position_value_dkk": 2878.95,
+      "failed_filters": []
+    }
+  ],
+  "near_miss": [
+    {
+      "ticker": "CSCO",
+      "close": 130.62,
+      "pattern": "Bullish engulfing",
+      "setup_type": "Reversal",
+      "entry": 130.72,
+      "stop": 129.16,
+      "target": 133.83,
+      "reward_risk": 2.0,
+      "beta": 0.89,
+      "return_1w_pct": 10.49,
+      "return_1m_pct": 38.86,
+      "return_3m_pct": 24.02,
+      "relative_strength_3m_pct": 33.68,
+      "volume_ratio": 1.1,
+      "score": 61.8,
+      "position_size_shares": 4,
+      "risk_dkk": 43.54,
+      "position_value_dkk": 3653.6,
+      "failed_filters": [
+        "beta_below_threshold"
+      ]
+    },
+    {
+      "ticker": "CPRT",
+      "close": 33.6,
+      "pattern": "Morning star",
+      "setup_type": "Reversal",
+      "entry": 33.64,
+      "stop": 32.95,
+      "target": 35.03,
+      "reward_risk": 2.0,
+      "beta": -0.19,
+      "return_1w_pct": 2.17,
+      "return_1m_pct": 8.33,
+      "return_3m_pct": 16.08,
+      "relative_strength_3m_pct": 25.73,
+      "volume_ratio": 1.27,
+      "score": 53.6,
+      "position_size_shares": 17,
+      "risk_dkk": 82.09,
+      "position_value_dkk": 3996.45,
+      "failed_filters": [
+        "beta_below_threshold"
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "close": 392.35,
+      "pattern": "Bullish engulfing",
+      "setup_type": "Reversal",
+      "entry": 392.75,
+      "stop": 382.28,
+      "target": 413.7,
+      "reward_risk": 2.0,
+      "beta": 1.37,
+      "return_1w_pct": 7.99,
+      "return_1m_pct": 4.58,
+      "return_3m_pct": 3.34,
+      "relative_strength_3m_pct": 12.99,
+      "volume_ratio": 0.72,
+      "score": 31.5,
+      "position_size_shares": 1,
+      "risk_dkk": 73.19,
+      "position_value_dkk": 2744.35,
+      "failed_filters": [
+        "volume_not_above_20d"
+      ]
+    }
+  ],
+  "changes": {
+    "new": [
+      "PLTR"
+    ],
+    "removed": []
+  },
+  "data_failures": [
+    "EA"
+  ]
+}
