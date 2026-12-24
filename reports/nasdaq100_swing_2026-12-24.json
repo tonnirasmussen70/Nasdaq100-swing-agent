@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-24T01:38:39.238020+00:00",
+  "qualified": [],
+  "near_miss": [
+    {
+      "ticker": "PLTR",
+      "close": 207.82,
+      "pattern": "Hammer",
+      "setup_type": "Reversal",
+      "entry": 208.09,
+      "stop": 203.05,
+      "target": 218.18,
+      "reward_risk": 2.0,
+      "beta": 1.22,
+      "return_1w_pct": 15.62,
+      "return_1m_pct": 43.39,
+      "return_3m_pct": 7.28,
+      "relative_strength_3m_pct": 15.85,
+      "volume_ratio": 0.92,
+      "score": 40.7,
+      "position_size_shares": 2,
+      "risk_dkk": 70.65,
+      "position_value_dkk": 2913.45,
+      "failed_filters": [
+        "volume_not_above_20d"
+      ]
+    },
+    {
+      "ticker": "MPWR",
+      "close": 1450.18,
+      "pattern": "None",
+      "setup_type": "None",
+      "entry": 1456.55,
+      "stop": 1382.65,
+      "target": 1604.34,
+      "reward_risk": 2.0,
+      "beta": 2.09,
+      "return_1w_pct": 10.77,
+      "return_1m_pct": 24.19,
+      "return_3m_pct": 4.79,
+      "relative_strength_3m_pct": 13.36,
+      "volume_ratio": 1.06,
+      "score": 40.2,
+      "position_size_shares": 0,
+      "risk_dkk": 0.0,
+      "position_value_dkk": 0.0,
+      "failed_filters": [
+        "no_confirmed_1h_pattern"
+      ]
+    }
+  ],
+  "changes": {
+    "new": [],
+    "removed": [
+      "PLTR"
+    ]
+  },
+  "data_failures": [
+    "EA"
+  ]
+}

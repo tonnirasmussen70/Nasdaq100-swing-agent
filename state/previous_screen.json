@@ -1,10 +1,7 @@
 {
-  "qualified": [
-    "PLTR"
-  ],
+  "qualified": [],
   "near_miss": [
-    "CPRT",
-    "CSCO",
-    "TSLA"
+    "MPWR",
+    "PLTR"
   ]
 }
