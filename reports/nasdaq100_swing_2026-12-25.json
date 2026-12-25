@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-12-25T01:30:32.327894+00:00",
+  "qualified": [],
+  "near_miss": [
+    {
+      "ticker": "CSCO",
+      "close": 133.22,
+      "pattern": "Bullish engulfing",
+      "setup_type": "Reversal",
+      "entry": 133.28,
+      "stop": 130.63,
+      "target": 138.59,
+      "reward_risk": 2.0,
+      "beta": 0.89,
+      "return_1w_pct": 9.11,
+      "return_1m_pct": 35.42,
+      "return_3m_pct": 23.02,
+      "relative_strength_3m_pct": 31.53,
+      "volume_ratio": 1.41,
+      "score": 67.0,
+      "position_size_shares": 4,
+      "risk_dkk": 74.11,
+      "position_value_dkk": 3723.33,
+      "failed_filters": [
+        "beta_below_threshold"
+      ]
+    }
+  ],
+  "changes": {
+    "new": [],
+    "removed": []
+  },
+  "data_failures": [
+    "EA"
+  ]
+}
