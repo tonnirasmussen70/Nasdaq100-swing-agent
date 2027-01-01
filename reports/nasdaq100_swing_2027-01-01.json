@@ -1,0 +1,37 @@
+{
+  "generated_at": "2027-01-01T01:58:38.669953+00:00",
+  "qualified": [],
+  "near_miss": [
+    {
+      "ticker": "PLTR",
+      "close": 210.44,
+      "pattern": "None",
+      "setup_type": "None",
+      "entry": 211.73,
+      "stop": 206.93,
+      "target": 221.33,
+      "reward_risk": 2.0,
+      "beta": 1.21,
+      "return_1w_pct": 3.48,
+      "return_1m_pct": 26.44,
+      "return_3m_pct": 13.83,
+      "relative_strength_3m_pct": 24.44,
+      "volume_ratio": 1.2,
+      "score": 48.6,
+      "position_size_shares": 2,
+      "risk_dkk": 68.05,
+      "position_value_dkk": 3002.62,
+      "failed_filters": [
+        "no_confirmed_1h_pattern"
+      ]
+    }
+  ],
+  "changes": {
+    "new": [],
+    "removed": []
+  },
+  "data_failures": [
+    "EA",
+    "WBD"
+  ]
+}
