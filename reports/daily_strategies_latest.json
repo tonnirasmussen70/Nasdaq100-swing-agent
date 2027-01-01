@@ -1,18 +1,42 @@
 {
-  "generated_at": "2026-12-31T02:43:06.851857+00:00",
+  "generated_at": "2027-01-01T02:44:50.552676+00:00",
   "mode": "paper_observation",
   "pullback": [
     {
       "ticker": "TSLA",
-      "close": 387.54,
-      "rsi14": 52.4,
-      "atr14": 13.13,
-      "return_3m_pct": 9.2,
-      "rs_vs_ndx_3m_pct": 18.6,
-      "volume_ratio": 0.63,
-      "entry": 387.54,
-      "stop": 364.57,
-      "target_2r": 433.48
+      "close": 389.99,
+      "rsi14": 53.5,
+      "atr14": 12.62,
+      "return_3m_pct": 10.1,
+      "rs_vs_ndx_3m_pct": 20.7,
+      "volume_ratio": 0.78,
+      "entry": 389.99,
+      "stop": 367.91,
+      "target_2r": 434.15
+    },
+    {
+      "ticker": "MDLZ",
+      "close": 62.79,
+      "rsi14": 42.6,
+      "atr14": 1.08,
+      "return_3m_pct": 9.6,
+      "rs_vs_ndx_3m_pct": 20.2,
+      "volume_ratio": 0.5,
+      "entry": 62.79,
+      "stop": 60.91,
+      "target_2r": 66.56
+    },
+    {
+      "ticker": "KHC",
+      "close": 24.07,
+      "rsi14": 47.2,
+      "atr14": 0.58,
+      "return_3m_pct": 8.9,
+      "rs_vs_ndx_3m_pct": 19.5,
+      "volume_ratio": 0.57,
+      "entry": 24.07,
+      "stop": 23.06,
+      "target_2r": 26.09
     }
   ],
   "breakout": [],
